@@ -1,0 +1,20 @@
+*.backup-*
+*.tmp
+*.bak
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+.idea/
+.vscode/
+*.swp
+*.swo
+
+.venv/
+__pycache__/
+*.log
+
+# Ghi chú / snippet phân tích local — không commit
+use-text-input-module.txt
+sources/
